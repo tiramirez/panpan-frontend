@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-terracotta: #D95F4B;
+  --color-brand-rose: #C4705E;
+  --color-brand-rose-dark: #8A3E2E;
+  --color-brand-rose-light: #F2BEB3;
+  --color-brand-rose-wash: #FDF7F5;
+  --color-brand-cream: #FAF8F5;
+  --color-brand-off-white: #FDFAF8;
+  --color-brand-warm-gray: #9B8D85;
+  --color-brand-border: #E8E2DC;
+  --color-brand-text-primary: #1A1514;
+  --color-brand-sage: #5A7A5C;
+  --color-brand-error: #B84A38;
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'DM Serif Display', serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@keyframes bounce-top {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-6px); }
+  60%  { transform: translateY(3px); }
+  100% { transform: translateY(0); }
+}
+@keyframes bounce-bottom {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(6px); }
+  60%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.animate-bounce-top    { animation: bounce-top    0.35s ease-out; }
+.animate-bounce-bottom { animation: bounce-bottom 0.35s ease-out; }
+
+@keyframes cart-pop {
+  0%   { transform: scale(1)    translateY(0);    color: inherit; }
+  20%  { transform: scale(1.22) translateY(-6px); color: #C4705E; }
+  70%  { transform: scale(1.45) translateY(2px);  color: #C4705E; }
+  100% { transform: scale(1)    translateY(0);    color: inherit; }
+}
+.animate-cart-pop {
+  animation: cart-pop 0.4s ease-out;
+  display: inline-block;
+  transform-origin: left center;
+}
